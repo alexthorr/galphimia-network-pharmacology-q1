@@ -1,0 +1,10 @@
+rdkit>=2024.03
+pandas>=2.2
+numpy>=1.26
+scipy>=1.13
+networkx>=3.2
+matplotlib>=3.8
+gemmi>=0.6
+meeko>=0.6
+prolif>=2.1
+MDAnalysis>=2.7

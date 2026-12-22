@@ -1,0 +1,2412 @@
+{
+  "nodes": [
+    {
+      "data": {
+        "id": "GG01",
+        "label": "Galphimine A",
+        "type": "compound_galphimine",
+        "cohort": "specific",
+        "pubchem_cid": "21578020.0",
+        "mw": 532.67,
+        "clogp": 2.67,
+        "tpsa": 133.52,
+        "cns_mpo": 2.66,
+        "pains": 0,
+        "lipinski_viol": 1,
+        "sar_note": "C-6 OH: Potent anti-inflammatory TPA (ED50=0.81 mg/ear, Emax=99.0%); antagonizes haloperidol catalepsy"
+      }
+    },
+    {
+      "data": {
+        "id": "GG02",
+        "label": "Galphimine B",
+        "type": "compound_galphimine",
+        "cohort": "specific",
+        "pubchem_cid": "127671.0",
+        "mw": 516.68,
+        "clogp": 3.7,
+        "tpsa": 113.29,
+        "cns_mpo": 2.19,
+        "pains": 0,
+        "lipinski_viol": 1,
+        "sar_note": "C-6 H (deoxy): Clinical anxiolytic marker (VTA dopaminergic/NMDA modulation); potentiates haloperidol catalepsy; INACTIVE in TPA (17.0%)"
+      }
+    },
+    {
+      "data": {
+        "id": "GG03",
+        "label": "Galphimine C",
+        "type": "compound_galphimine",
+        "cohort": "specific",
+        "pubchem_cid": "21578026.0",
+        "mw": 516.68,
+        "clogp": 3.7,
+        "tpsa": 113.29,
+        "cns_mpo": 2.19,
+        "pains": 0,
+        "lipinski_viol": 1,
+        "sar_note": "Minor nor-seco-friedelane included in Cambero Acosta 2025 target network"
+      }
+    },
+    {
+      "data": {
+        "id": "GG04",
+        "label": "Galphimine D",
+        "type": "compound_galphimine",
+        "cohort": "specific",
+        "pubchem_cid": "162903919.0",
+        "mw": 574.71,
+        "clogp": 3.24,
+        "tpsa": 139.59,
+        "cns_mpo": 2.42,
+        "pains": 0,
+        "lipinski_viol": 1,
+        "sar_note": "Minor nor-seco-friedelane included in Cambero Acosta 2025 target network"
+      }
+    },
+    {
+      "data": {
+        "id": "GG05",
+        "label": "Galphimine E",
+        "type": "compound_galphimine",
+        "cohort": "specific",
+        "pubchem_cid": "21578019.0",
+        "mw": 574.71,
+        "clogp": 3.24,
+        "tpsa": 139.59,
+        "cns_mpo": 2.42,
+        "pains": 0,
+        "lipinski_viol": 1,
+        "sar_note": "C-6 OAc: Most potent anti-inflammatory in TPA (ED50=0.31 mg/ear, Emax=90.8%); antagonizes haloperidol catalepsy"
+      }
+    },
+    {
+      "data": {
+        "id": "GG06",
+        "label": "Galphimine F",
+        "type": "compound_galphimine",
+        "cohort": "specific",
+        "pubchem_cid": "21578022.0",
+        "mw": 516.68,
+        "clogp": 3.7,
+        "tpsa": 113.29,
+        "cns_mpo": 2.19,
+        "pains": 0,
+        "lipinski_viol": 1,
+        "sar_note": "Minor nor-seco-friedelane included in Cambero Acosta 2025 target network"
+      }
+    },
+    {
+      "data": {
+        "id": "GG08",
+        "label": "Galphimine H",
+        "type": "compound_galphimine",
+        "cohort": "specific",
+        "pubchem_cid": "162957748.0",
+        "mw": 532.67,
+        "clogp": 2.67,
+        "tpsa": 133.52,
+        "cns_mpo": 2.66,
+        "pains": 0,
+        "lipinski_viol": 1,
+        "sar_note": "Minor nor-seco-friedelane included in Cambero Acosta 2025 target network"
+      }
+    },
+    {
+      "data": {
+        "id": "GG15",
+        "label": "Quercetin",
+        "type": "compound_flavonoid",
+        "cohort": "flavonoid_injected",
+        "pubchem_cid": "5280343.0",
+        "mw": 302.24,
+        "clogp": 1.99,
+        "tpsa": 131.36,
+        "cns_mpo": 4.0,
+        "pains": 1,
+        "lipinski_viol": 0,
+        "sar_note": "Ubiquitous FHC benchmark (Diao 2026); catechol PAINS alert (Phantom PAINS evaluation)"
+      }
+    },
+    {
+      "data": {
+        "id": "GG16",
+        "label": "Kaempferol",
+        "type": "compound_flavonoid",
+        "cohort": "flavonoid_injected",
+        "pubchem_cid": "5280863.0",
+        "mw": 286.24,
+        "clogp": 2.28,
+        "tpsa": 111.13,
+        "cns_mpo": 4.15,
+        "pains": 0,
+        "lipinski_viol": 0,
+        "sar_note": "Ubiquitous FHC benchmark (Diao 2026); high ChEMBL annotation density"
+      }
+    },
+    {
+      "data": {
+        "id": "GG17",
+        "label": "Gallic acid",
+        "type": "compound_flavonoid",
+        "cohort": "flavonoid_injected",
+        "pubchem_cid": "370.0",
+        "mw": 170.12,
+        "clogp": 0.5,
+        "tpsa": 97.99,
+        "cns_mpo": 4.73,
+        "pains": 1,
+        "lipinski_viol": 0,
+        "sar_note": "Ubiquitous phenolic; pyrogallol PAINS alert; inactive in topical TPA"
+      }
+    },
+    {
+      "data": {
+        "id": "PRKCA",
+        "label": "PRKCA",
+        "type": "target_specific",
+        "cohort": "specific",
+        "origin": "Galphimine_Specific_Only",
+        "uniprot": "P17252",
+        "target_class": "Kinase",
+        "ot_anxiety": 0.337,
+        "ot_gad": 0.0,
+        "n_galph_p010": 7,
+        "max_st_prob": 0.1339,
+        "deg_a2_all": 3,
+        "deg_a2_notm": 0,
+        "deg_a2_phys": 1,
+        "deg_ab_all": 4,
+        "deg_ab_notm": 1,
+        "is_docking_target": false
+      }
+    },
+    {
+      "data": {
+        "id": "NR3C1",
+        "label": "NR3C1",
+        "type": "target_specific",
+        "cohort": "specific",
+        "origin": "Galphimine_Specific_Only",
+        "uniprot": "P04150",
+        "target_class": "Nuclear receptor",
+        "ot_anxiety": 0.144,
+        "ot_gad": 0.019,
+        "n_galph_p010": 5,
+        "max_st_prob": 0.1422,
+        "deg_a2_all": 5,
+        "deg_a2_notm": 1,
+        "deg_a2_phys": 2,
+        "deg_ab_all": 9,
+        "deg_ab_notm": 1,
+        "is_docking_target": true
+      }
+    },
+    {
+      "data": {
+        "id": "OPRK1",
+        "label": "OPRK1",
+        "type": "target_specific",
+        "cohort": "specific",
+        "origin": "Galphimine_Specific_Only",
+        "uniprot": "P41145",
+        "target_class": "Family A G protein-coupled receptor",
+        "ot_anxiety": 0.383,
+        "ot_gad": 0.074,
+        "n_galph_p010": 5,
+        "max_st_prob": 0.1257,
+        "deg_a2_all": 0,
+        "deg_a2_notm": 0,
+        "deg_a2_phys": 0,
+        "deg_ab_all": 0,
+        "deg_ab_notm": 0,
+        "is_docking_target": false
+      }
+    },
+    {
+      "data": {
+        "id": "OPRD1",
+        "label": "OPRD1",
+        "type": "target_specific",
+        "cohort": "specific",
+        "origin": "Galphimine_Specific_Only",
+        "uniprot": "P41143",
+        "target_class": "Family A G protein-coupled receptor",
+        "ot_anxiety": 0.35,
+        "ot_gad": 0.0,
+        "n_galph_p010": 5,
+        "max_st_prob": 0.1257,
+        "deg_a2_all": 2,
+        "deg_a2_notm": 0,
+        "deg_a2_phys": 0,
+        "deg_ab_all": 2,
+        "deg_ab_notm": 0,
+        "is_docking_target": false
+      }
+    },
+    {
+      "data": {
+        "id": "PGR",
+        "label": "PGR",
+        "type": "target_specific",
+        "cohort": "specific",
+        "origin": "Galphimine_Specific_Only",
+        "uniprot": "P06401",
+        "target_class": "Nuclear receptor",
+        "ot_anxiety": 0.33,
+        "ot_gad": 0.0,
+        "n_galph_p010": 5,
+        "max_st_prob": 0.1257,
+        "deg_a2_all": 6,
+        "deg_a2_notm": 1,
+        "deg_a2_phys": 2,
+        "deg_ab_all": 8,
+        "deg_ab_notm": 2,
+        "is_docking_target": false
+      }
+    },
+    {
+      "data": {
+        "id": "PTGS2",
+        "label": "PTGS2",
+        "type": "target_specific",
+        "cohort": "specific",
+        "origin": "Galphimine_Specific_Only",
+        "uniprot": "P35354",
+        "target_class": "Oxidoreductase",
+        "ot_anxiety": 0.235,
+        "ot_gad": 0.0,
+        "n_galph_p010": 5,
+        "max_st_prob": 0.1257,
+        "deg_a2_all": 7,
+        "deg_a2_notm": 1,
+        "deg_a2_phys": 0,
+        "deg_ab_all": 11,
+        "deg_ab_notm": 1,
+        "is_docking_target": false
+      }
+    },
+    {
+      "data": {
+        "id": "VAV1",
+        "label": "VAV1",
+        "type": "target_specific",
+        "cohort": "specific",
+        "origin": "Galphimine_Specific_Only",
+        "uniprot": "P15498",
+        "target_class": "Unclassified protein",
+        "ot_anxiety": 0.118,
+        "ot_gad": 0.0,
+        "n_galph_p010": 3,
+        "max_st_prob": 0.1257,
+        "deg_a2_all": 0,
+        "deg_a2_notm": 0,
+        "deg_a2_phys": 0,
+        "deg_ab_all": 1,
+        "deg_ab_notm": 1,
+        "is_docking_target": false
+      }
+    },
+    {
+      "data": {
+        "id": "SCN9A",
+        "label": "SCN9A",
+        "type": "target_specific",
+        "cohort": "specific",
+        "origin": "Galphimine_Specific_Only",
+        "uniprot": "Q15858",
+        "target_class": "Voltage-gated ion channel",
+        "ot_anxiety": 0.408,
+        "ot_gad": 0.074,
+        "n_galph_p010": 2,
+        "max_st_prob": 0.1219,
+        "deg_a2_all": 0,
+        "deg_a2_notm": 0,
+        "deg_a2_phys": 0,
+        "deg_ab_all": 0,
+        "deg_ab_notm": 0,
+        "is_docking_target": false
+      }
+    },
+    {
+      "data": {
+        "id": "ADRB2",
+        "label": "ADRB2",
+        "type": "target_specific",
+        "cohort": "specific",
+        "origin": "Galphimine_Specific_Only",
+        "uniprot": "P07550",
+        "target_class": "Family A G protein-coupled receptor",
+        "ot_anxiety": 0.404,
+        "ot_gad": 0.013,
+        "n_galph_p010": 1,
+        "max_st_prob": 0.1257,
+        "deg_a2_all": 7,
+        "deg_a2_notm": 2,
+        "deg_a2_phys": 4,
+        "deg_ab_all": 9,
+        "deg_ab_notm": 2,
+        "is_docking_target": false
+      }
+    },
+    {
+      "data": {
+        "id": "ADRB1",
+        "label": "ADRB1",
+        "type": "target_specific",
+        "cohort": "specific",
+        "origin": "Galphimine_Specific_Only",
+        "uniprot": "P08588",
+        "target_class": "Family A G protein-coupled receptor",
+        "ot_anxiety": 0.384,
+        "ot_gad": 0.004,
+        "n_galph_p010": 1,
+        "max_st_prob": 0.1257,
+        "deg_a2_all": 2,
+        "deg_a2_notm": 2,
+        "deg_a2_phys": 2,
+        "deg_ab_all": 4,
+        "deg_ab_notm": 2,
+        "is_docking_target": false
+      }
+    },
+    {
+      "data": {
+        "id": "ADRB3",
+        "label": "ADRB3",
+        "type": "target_specific",
+        "cohort": "specific",
+        "origin": "Galphimine_Specific_Only",
+        "uniprot": "P13945",
+        "target_class": "Family A G protein-coupled receptor",
+        "ot_anxiety": 0.374,
+        "ot_gad": 0.368,
+        "n_galph_p010": 1,
+        "max_st_prob": 0.1257,
+        "deg_a2_all": 2,
+        "deg_a2_notm": 2,
+        "deg_a2_phys": 2,
+        "deg_ab_all": 3,
+        "deg_ab_notm": 2,
+        "is_docking_target": false
+      }
+    },
+    {
+      "data": {
+        "id": "OXTR",
+        "label": "OXTR",
+        "type": "target_specific",
+        "cohort": "specific",
+        "origin": "Galphimine_Specific_Only",
+        "uniprot": "P30559",
+        "target_class": "Family A G protein-coupled receptor",
+        "ot_anxiety": 0.33,
+        "ot_gad": 0.035,
+        "n_galph_p010": 1,
+        "max_st_prob": 0.1257,
+        "deg_a2_all": 5,
+        "deg_a2_notm": 0,
+        "deg_a2_phys": 1,
+        "deg_ab_all": 7,
+        "deg_ab_notm": 0,
+        "is_docking_target": false
+      }
+    },
+    {
+      "data": {
+        "id": "ALK",
+        "label": "ALK",
+        "type": "target_specific",
+        "cohort": "specific",
+        "origin": "Both_Galphimine_and_Flavonoid",
+        "uniprot": "Q9UM73",
+        "target_class": "Kinase",
+        "ot_anxiety": 0.114,
+        "ot_gad": 0.0,
+        "n_galph_p010": 1,
+        "max_st_prob": 0.1257,
+        "deg_a2_all": 1,
+        "deg_a2_notm": 0,
+        "deg_a2_phys": 0,
+        "deg_ab_all": 3,
+        "deg_ab_notm": 1,
+        "is_docking_target": false
+      }
+    },
+    {
+      "data": {
+        "id": "IL1B",
+        "label": "IL1B",
+        "type": "target_specific",
+        "cohort": "specific",
+        "origin": "Galphimine_Specific_Only",
+        "uniprot": "P01584",
+        "target_class": "Secreted protein",
+        "ot_anxiety": 0.108,
+        "ot_gad": 0.052,
+        "n_galph_p010": 1,
+        "max_st_prob": 0.1257,
+        "deg_a2_all": 6,
+        "deg_a2_notm": 1,
+        "deg_a2_phys": 0,
+        "deg_ab_all": 10,
+        "deg_ab_notm": 1,
+        "is_docking_target": false
+      }
+    },
+    {
+      "data": {
+        "id": "BRAF",
+        "label": "BRAF",
+        "type": "target_flavonoid",
+        "cohort": "flavonoid_injected",
+        "origin": "Both_Galphimine_and_Flavonoid",
+        "uniprot": "P15056",
+        "target_class": "Kinase",
+        "ot_anxiety": 0.119,
+        "ot_gad": 0.0,
+        "n_galph_p010": 0,
+        "max_st_prob": 0.0744,
+        "deg_a2_all": 0,
+        "deg_a2_notm": 0,
+        "deg_a2_phys": 0,
+        "deg_ab_all": 6,
+        "deg_ab_notm": 1,
+        "is_docking_target": false
+      }
+    },
+    {
+      "data": {
+        "id": "DRD4",
+        "label": "DRD4",
+        "type": "target_flavonoid",
+        "cohort": "flavonoid_injected",
+        "origin": "Flavonoid_Injected_Only",
+        "uniprot": "",
+        "target_class": "ChEMBL Experimental Target",
+        "ot_anxiety": 0.582,
+        "ot_gad": 0.005,
+        "n_galph_p010": 0,
+        "max_st_prob": 0.0,
+        "deg_a2_all": 0,
+        "deg_a2_notm": 0,
+        "deg_a2_phys": 0,
+        "deg_ab_all": 5,
+        "deg_ab_notm": 0,
+        "is_docking_target": false
+      }
+    },
+    {
+      "data": {
+        "id": "CA2",
+        "label": "CA2",
+        "type": "target_flavonoid",
+        "cohort": "flavonoid_injected",
+        "origin": "Flavonoid_Injected_Only",
+        "uniprot": "",
+        "target_class": "ChEMBL Experimental Target",
+        "ot_anxiety": 0.401,
+        "ot_gad": 0.0,
+        "n_galph_p010": 0,
+        "max_st_prob": 0.0,
+        "deg_a2_all": 0,
+        "deg_a2_notm": 0,
+        "deg_a2_phys": 0,
+        "deg_ab_all": 1,
+        "deg_ab_notm": 0,
+        "is_docking_target": false
+      }
+    },
+    {
+      "data": {
+        "id": "CA4",
+        "label": "CA4",
+        "type": "target_flavonoid",
+        "cohort": "flavonoid_injected",
+        "origin": "Flavonoid_Injected_Only",
+        "uniprot": "",
+        "target_class": "ChEMBL Experimental Target",
+        "ot_anxiety": 0.398,
+        "ot_gad": 0.0,
+        "n_galph_p010": 0,
+        "max_st_prob": 0.0,
+        "deg_a2_all": 0,
+        "deg_a2_notm": 0,
+        "deg_a2_phys": 0,
+        "deg_ab_all": 2,
+        "deg_ab_notm": 0,
+        "is_docking_target": false
+      }
+    },
+    {
+      "data": {
+        "id": "FTO",
+        "label": "FTO",
+        "type": "target_flavonoid",
+        "cohort": "flavonoid_injected",
+        "origin": "Flavonoid_Injected_Only",
+        "uniprot": "",
+        "target_class": "ChEMBL Experimental Target",
+        "ot_anxiety": 0.321,
+        "ot_gad": 0.0,
+        "n_galph_p010": 0,
+        "max_st_prob": 0.0,
+        "deg_a2_all": 0,
+        "deg_a2_notm": 0,
+        "deg_a2_phys": 0,
+        "deg_ab_all": 1,
+        "deg_ab_notm": 0,
+        "is_docking_target": false
+      }
+    },
+    {
+      "data": {
+        "id": "SNCA",
+        "label": "SNCA",
+        "type": "target_flavonoid",
+        "cohort": "flavonoid_injected",
+        "origin": "Flavonoid_Injected_Only",
+        "uniprot": "",
+        "target_class": "ChEMBL Experimental Target",
+        "ot_anxiety": 0.241,
+        "ot_gad": 0.0,
+        "n_galph_p010": 0,
+        "max_st_prob": 0.0,
+        "deg_a2_all": 0,
+        "deg_a2_notm": 0,
+        "deg_a2_phys": 0,
+        "deg_ab_all": 5,
+        "deg_ab_notm": 0,
+        "is_docking_target": false
+      }
+    },
+    {
+      "data": {
+        "id": "NOX4",
+        "label": "NOX4",
+        "type": "target_flavonoid",
+        "cohort": "flavonoid_injected",
+        "origin": "Flavonoid_Injected_Only",
+        "uniprot": "",
+        "target_class": "ChEMBL Experimental Target",
+        "ot_anxiety": 0.205,
+        "ot_gad": 0.0,
+        "n_galph_p010": 0,
+        "max_st_prob": 0.0,
+        "deg_a2_all": 0,
+        "deg_a2_notm": 0,
+        "deg_a2_phys": 0,
+        "deg_ab_all": 3,
+        "deg_ab_notm": 0,
+        "is_docking_target": false
+      }
+    },
+    {
+      "data": {
+        "id": "PIK3R1",
+        "label": "PIK3R1",
+        "type": "target_flavonoid",
+        "cohort": "flavonoid_injected",
+        "origin": "Flavonoid_Injected_Only",
+        "uniprot": "",
+        "target_class": "ChEMBL Experimental Target",
+        "ot_anxiety": 0.153,
+        "ot_gad": 0.0,
+        "n_galph_p010": 0,
+        "max_st_prob": 0.0,
+        "deg_a2_all": 0,
+        "deg_a2_notm": 0,
+        "deg_a2_phys": 0,
+        "deg_ab_all": 7,
+        "deg_ab_notm": 3,
+        "is_docking_target": false
+      }
+    },
+    {
+      "data": {
+        "id": "MAOA",
+        "label": "MAOA",
+        "type": "target_flavonoid",
+        "cohort": "flavonoid_injected",
+        "origin": "Flavonoid_Injected_Only",
+        "uniprot": "",
+        "target_class": "ChEMBL Experimental Target",
+        "ot_anxiety": 0.106,
+        "ot_gad": 0.019,
+        "n_galph_p010": 0,
+        "max_st_prob": 0.0,
+        "deg_a2_all": 0,
+        "deg_a2_notm": 0,
+        "deg_a2_phys": 0,
+        "deg_ab_all": 9,
+        "deg_ab_notm": 0,
+        "is_docking_target": false
+      }
+    },
+    {
+      "data": {
+        "id": "hsa04080",
+        "label": "Neuroactive ligand-receptor interaction (KEGG)",
+        "type": "pathway",
+        "cohort": "specific",
+        "fdr": "1.20e-05",
+        "fe": 25.5,
+        "genes": "NR3C1; OPRD1; ADRB2; OXTR; ADRB3; ADRB1"
+      }
+    },
+    {
+      "data": {
+        "id": "hsa04020",
+        "label": "Calcium signaling pathway (KEGG)",
+        "type": "pathway",
+        "cohort": "specific",
+        "fdr": "1.25e-05",
+        "fe": 36.59,
+        "genes": "ADRB2; OXTR; ADRB3; ADRB1; PRKCA"
+      }
+    },
+    {
+      "data": {
+        "id": "GO:0007610",
+        "label": "Behavior (Process)",
+        "type": "pathway",
+        "cohort": "specific",
+        "fdr": "5.70e-05",
+        "fe": 16.36,
+        "genes": "NR3C1; OPRD1; OXTR; ADRB3; PTGS2; ALK; SCN9A"
+      }
+    },
+    {
+      "data": {
+        "id": "HSA-388396",
+        "label": "GPCR downstream signalling (RCTM)",
+        "type": "pathway",
+        "cohort": "specific",
+        "fdr": "1.10e-04",
+        "fe": 15.68,
+        "genes": "OPRD1; ADRB2; OXTR; ADRB3; ADRB1; PRKCA; VAV1"
+      }
+    },
+    {
+      "data": {
+        "id": "HSA-6785807",
+        "label": "Interleukin-4 and Interleukin-13 signaling (RCTM)",
+        "type": "pathway",
+        "cohort": "specific",
+        "fdr": "1.32e-02",
+        "fe": 39.18,
+        "genes": "OPRD1; IL1B; PTGS2"
+      }
+    },
+    {
+      "data": {
+        "id": "HSA-4090294",
+        "label": "SUMOylation of intracellular receptors (RCTM)",
+        "type": "pathway",
+        "cohort": "specific",
+        "fdr": "3.94e-02",
+        "fe": 99.93,
+        "genes": "NR3C1; PGR"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "data": {
+        "id": "ct_GG01_PRKCA",
+        "source": "GG01",
+        "target": "PRKCA",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1302,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG01_NR3C1",
+        "source": "GG01",
+        "target": "NR3C1",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1219,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG01_PGR",
+        "source": "GG01",
+        "target": "PGR",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1219,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG01_PTGS2",
+        "source": "GG01",
+        "target": "PTGS2",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1219,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG01_VAV1",
+        "source": "GG01",
+        "target": "VAV1",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1219,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG01_OPRK1",
+        "source": "GG01",
+        "target": "OPRK1",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1219,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG01_OPRD1",
+        "source": "GG01",
+        "target": "OPRD1",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1219,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG01_SCN9A",
+        "source": "GG01",
+        "target": "SCN9A",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1219,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG02_PRKCA",
+        "source": "GG02",
+        "target": "PRKCA",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1339,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG02_NR3C1",
+        "source": "GG02",
+        "target": "NR3C1",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1257,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG02_PGR",
+        "source": "GG02",
+        "target": "PGR",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1257,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG02_OPRK1",
+        "source": "GG02",
+        "target": "OPRK1",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1257,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG02_PTGS2",
+        "source": "GG02",
+        "target": "PTGS2",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1257,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG02_OPRD1",
+        "source": "GG02",
+        "target": "OPRD1",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1257,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG02_VAV1",
+        "source": "GG02",
+        "target": "VAV1",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1257,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG02_OXTR",
+        "source": "GG02",
+        "target": "OXTR",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1257,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG02_IL1B",
+        "source": "GG02",
+        "target": "IL1B",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1257,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG03_NR3C1",
+        "source": "GG03",
+        "target": "NR3C1",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1422,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG03_PRKCA",
+        "source": "GG03",
+        "target": "PRKCA",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1339,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG03_OPRK1",
+        "source": "GG03",
+        "target": "OPRK1",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1257,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG03_PGR",
+        "source": "GG03",
+        "target": "PGR",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1257,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG03_PTGS2",
+        "source": "GG03",
+        "target": "PTGS2",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1257,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG03_OPRD1",
+        "source": "GG03",
+        "target": "OPRD1",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1257,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG03_ALK",
+        "source": "GG03",
+        "target": "ALK",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1257,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG03_ADRB2",
+        "source": "GG03",
+        "target": "ADRB2",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1257,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG03_ADRB1",
+        "source": "GG03",
+        "target": "ADRB1",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1257,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG03_ADRB3",
+        "source": "GG03",
+        "target": "ADRB3",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1257,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG04_PRKCA",
+        "source": "GG04",
+        "target": "PRKCA",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1011,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG05_PRKCA",
+        "source": "GG05",
+        "target": "PRKCA",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.11,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG06_NR3C1",
+        "source": "GG06",
+        "target": "NR3C1",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1257,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG06_PRKCA",
+        "source": "GG06",
+        "target": "PRKCA",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1257,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG06_OPRK1",
+        "source": "GG06",
+        "target": "OPRK1",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1257,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG06_PGR",
+        "source": "GG06",
+        "target": "PGR",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1257,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG06_PTGS2",
+        "source": "GG06",
+        "target": "PTGS2",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1257,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG06_OPRD1",
+        "source": "GG06",
+        "target": "OPRD1",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1257,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG08_NR3C1",
+        "source": "GG08",
+        "target": "NR3C1",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1219,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG08_PRKCA",
+        "source": "GG08",
+        "target": "PRKCA",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1219,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG08_PTGS2",
+        "source": "GG08",
+        "target": "PTGS2",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1219,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG08_OPRK1",
+        "source": "GG08",
+        "target": "OPRK1",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1219,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG08_PGR",
+        "source": "GG08",
+        "target": "PGR",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1219,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG08_SCN9A",
+        "source": "GG08",
+        "target": "SCN9A",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1219,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG08_OPRD1",
+        "source": "GG08",
+        "target": "OPRD1",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1219,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG08_VAV1",
+        "source": "GG08",
+        "target": "VAV1",
+        "etype": "ct_pred_galphimine",
+        "cohort": "specific",
+        "score": 0.1219,
+        "evidence": "prediccion_in_silico (SwissTargetPrediction)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG15_ALK",
+        "source": "GG15",
+        "target": "ALK",
+        "etype": "ct_exp_flavonoid",
+        "cohort": "flavonoid_injected",
+        "score": 3320.0,
+        "evidence": "experimental_verificado (ChEMBL IC50=3320 nM)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG15_BRAF",
+        "source": "GG15",
+        "target": "BRAF",
+        "etype": "ct_exp_flavonoid",
+        "cohort": "flavonoid_injected",
+        "score": 7589.0,
+        "evidence": "experimental_verificado (ChEMBL IC50=7589 nM)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG15_CA2",
+        "source": "GG15",
+        "target": "CA2",
+        "etype": "ct_exp_flavonoid",
+        "cohort": "flavonoid_injected",
+        "score": 2540.0,
+        "evidence": "experimental_verificado (ChEMBL Ki=2540 nM)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG15_CA4",
+        "source": "GG15",
+        "target": "CA4",
+        "etype": "ct_exp_flavonoid",
+        "cohort": "flavonoid_injected",
+        "score": 7890.0,
+        "evidence": "experimental_verificado (ChEMBL Ki=7890 nM)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG15_DRD4",
+        "source": "GG15",
+        "target": "DRD4",
+        "etype": "ct_exp_flavonoid",
+        "cohort": "flavonoid_injected",
+        "score": 7846.0,
+        "evidence": "experimental_verificado (ChEMBL Ki=7846 nM)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG15_FTO",
+        "source": "GG15",
+        "target": "FTO",
+        "etype": "ct_exp_flavonoid",
+        "cohort": "flavonoid_injected",
+        "score": 9500.0,
+        "evidence": "experimental_verificado (ChEMBL IC50=9500 nM)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG15_MAOA",
+        "source": "GG15",
+        "target": "MAOA",
+        "etype": "ct_exp_flavonoid",
+        "cohort": "flavonoid_injected",
+        "score": 1520.0,
+        "evidence": "experimental_verificado (ChEMBL IC50=1520 nM)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG15_NOX4",
+        "source": "GG15",
+        "target": "NOX4",
+        "etype": "ct_exp_flavonoid",
+        "cohort": "flavonoid_injected",
+        "score": 680.0,
+        "evidence": "experimental_verificado (ChEMBL IC50=680 nM)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG15_PIK3R1",
+        "source": "GG15",
+        "target": "PIK3R1",
+        "etype": "ct_exp_flavonoid",
+        "cohort": "flavonoid_injected",
+        "score": 3800.0,
+        "evidence": "experimental_verificado (ChEMBL IC50=3800 nM)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG16_CA2",
+        "source": "GG16",
+        "target": "CA2",
+        "etype": "ct_exp_flavonoid",
+        "cohort": "flavonoid_injected",
+        "score": 9525.7,
+        "evidence": "experimental_verificado (ChEMBL Ki=9526 nM)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG16_NOX4",
+        "source": "GG16",
+        "target": "NOX4",
+        "etype": "ct_exp_flavonoid",
+        "cohort": "flavonoid_injected",
+        "score": 1200.0,
+        "evidence": "experimental_verificado (ChEMBL IC50=1200 nM)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG17_CA2",
+        "source": "GG17",
+        "target": "CA2",
+        "etype": "ct_exp_flavonoid",
+        "cohort": "flavonoid_injected",
+        "score": 2250.0,
+        "evidence": "experimental_verificado (ChEMBL Ki=2250 nM)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG17_CA4",
+        "source": "GG17",
+        "target": "CA4",
+        "etype": "ct_exp_flavonoid",
+        "cohort": "flavonoid_injected",
+        "score": 9800.0,
+        "evidence": "experimental_verificado (ChEMBL Ki=9800 nM)"
+      }
+    },
+    {
+      "data": {
+        "id": "ct_GG17_SNCA",
+        "source": "GG17",
+        "target": "SNCA",
+        "etype": "ct_exp_flavonoid",
+        "cohort": "flavonoid_injected",
+        "score": 4430.0,
+        "evidence": "experimental_verificado (ChEMBL IC50=4430 nM)"
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_DRD4_NR3C1",
+        "source": "DRD4",
+        "target": "NR3C1",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.434,
+        "score_no_tm": 0.067,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_ADRB2_DRD4",
+        "source": "ADRB2",
+        "target": "DRD4",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.477,
+        "score_no_tm": 0.329,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_ADRB1_DRD4",
+        "source": "ADRB1",
+        "target": "DRD4",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.672,
+        "score_no_tm": 0.333,
+        "survives_no_tm": false,
+        "is_physical": true,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_DRD4_OXTR",
+        "source": "DRD4",
+        "target": "OXTR",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.68,
+        "score_no_tm": 0.103,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_DRD4_MAOA",
+        "source": "DRD4",
+        "target": "MAOA",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.892,
+        "score_no_tm": 0.0,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": true
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_BRAF_NR3C1",
+        "source": "BRAF",
+        "target": "NR3C1",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.515,
+        "score_no_tm": 0.111,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_NR3C1_OXTR",
+        "source": "NR3C1",
+        "target": "OXTR",
+        "etype": "ppi",
+        "cohort": "specific",
+        "score": 0.521,
+        "score_no_tm": 0.0,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": true
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_MAOA_NR3C1",
+        "source": "MAOA",
+        "target": "NR3C1",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.555,
+        "score_no_tm": 0.054,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_IL1B_NR3C1",
+        "source": "IL1B",
+        "target": "NR3C1",
+        "etype": "ppi",
+        "cohort": "specific",
+        "score": 0.602,
+        "score_no_tm": 0.051,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_NR3C1_PIK3R1",
+        "source": "NR3C1",
+        "target": "PIK3R1",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.638,
+        "score_no_tm": 0.169,
+        "survives_no_tm": false,
+        "is_physical": true,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_NR3C1_PTGS2",
+        "source": "NR3C1",
+        "target": "PTGS2",
+        "etype": "ppi",
+        "cohort": "specific",
+        "score": 0.675,
+        "score_no_tm": 0.13,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_ADRB2_NR3C1",
+        "source": "ADRB2",
+        "target": "NR3C1",
+        "etype": "ppi",
+        "cohort": "specific",
+        "score": 0.727,
+        "score_no_tm": 0.102,
+        "survives_no_tm": false,
+        "is_physical": true,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_NR3C1_PGR",
+        "source": "NR3C1",
+        "target": "PGR",
+        "etype": "ppi",
+        "cohort": "specific",
+        "score": 0.733,
+        "score_no_tm": 0.5,
+        "survives_no_tm": true,
+        "is_physical": true,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_OPRD1_PTGS2",
+        "source": "OPRD1",
+        "target": "PTGS2",
+        "etype": "ppi",
+        "cohort": "specific",
+        "score": 0.467,
+        "score_no_tm": 0.0,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": true
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_ADRB2_OPRD1",
+        "source": "ADRB2",
+        "target": "OPRD1",
+        "etype": "ppi",
+        "cohort": "specific",
+        "score": 0.501,
+        "score_no_tm": 0.364,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_NOX4_PTGS2",
+        "source": "NOX4",
+        "target": "PTGS2",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.508,
+        "score_no_tm": 0.066,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_MAOA_NOX4",
+        "source": "MAOA",
+        "target": "NOX4",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.562,
+        "score_no_tm": 0.0,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": true
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_IL1B_NOX4",
+        "source": "IL1B",
+        "target": "NOX4",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.637,
+        "score_no_tm": 0.081,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_IL1B_PGR",
+        "source": "IL1B",
+        "target": "PGR",
+        "etype": "ppi",
+        "cohort": "specific",
+        "score": 0.406,
+        "score_no_tm": 0.051,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_IL1B_OXTR",
+        "source": "IL1B",
+        "target": "OXTR",
+        "etype": "ppi",
+        "cohort": "specific",
+        "score": 0.408,
+        "score_no_tm": 0.042,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_IL1B_MAOA",
+        "source": "IL1B",
+        "target": "MAOA",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.446,
+        "score_no_tm": 0.0,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": true
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_IL1B_PRKCA",
+        "source": "IL1B",
+        "target": "PRKCA",
+        "etype": "ppi",
+        "cohort": "specific",
+        "score": 0.459,
+        "score_no_tm": 0.066,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_IL1B_PIK3R1",
+        "source": "IL1B",
+        "target": "PIK3R1",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.476,
+        "score_no_tm": 0.0,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": true
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_ADRB2_IL1B",
+        "source": "ADRB2",
+        "target": "IL1B",
+        "etype": "ppi",
+        "cohort": "specific",
+        "score": 0.503,
+        "score_no_tm": 0.083,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_IL1B_SNCA",
+        "source": "IL1B",
+        "target": "SNCA",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.626,
+        "score_no_tm": 0.1,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_IL1B_PTGS2",
+        "source": "IL1B",
+        "target": "PTGS2",
+        "etype": "ppi",
+        "cohort": "specific",
+        "score": 0.974,
+        "score_no_tm": 0.656,
+        "survives_no_tm": true,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_CA2_CA4",
+        "source": "CA2",
+        "target": "CA4",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.557,
+        "score_no_tm": 0.183,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_CA4_SNCA",
+        "source": "CA4",
+        "target": "SNCA",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.426,
+        "score_no_tm": 0.08,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_ADRB2_MAOA",
+        "source": "ADRB2",
+        "target": "MAOA",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.402,
+        "score_no_tm": 0.0,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": true
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_ADRB2_PTGS2",
+        "source": "ADRB2",
+        "target": "PTGS2",
+        "etype": "ppi",
+        "cohort": "specific",
+        "score": 0.452,
+        "score_no_tm": 0.075,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_ADRB2_OXTR",
+        "source": "ADRB2",
+        "target": "OXTR",
+        "etype": "ppi",
+        "cohort": "specific",
+        "score": 0.542,
+        "score_no_tm": 0.055,
+        "survives_no_tm": false,
+        "is_physical": true,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_ADRB2_ADRB3",
+        "source": "ADRB2",
+        "target": "ADRB3",
+        "etype": "ppi",
+        "cohort": "specific",
+        "score": 0.94,
+        "score_no_tm": 0.901,
+        "survives_no_tm": true,
+        "is_physical": true,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_ADRB1_ADRB2",
+        "source": "ADRB1",
+        "target": "ADRB2",
+        "etype": "ppi",
+        "cohort": "specific",
+        "score": 0.956,
+        "score_no_tm": 0.921,
+        "survives_no_tm": true,
+        "is_physical": true,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_MAOA_OXTR",
+        "source": "MAOA",
+        "target": "OXTR",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.474,
+        "score_no_tm": 0.0,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": true
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_OXTR_PTGS2",
+        "source": "OXTR",
+        "target": "PTGS2",
+        "etype": "ppi",
+        "cohort": "specific",
+        "score": 0.507,
+        "score_no_tm": 0.0,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": true
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_OXTR_PGR",
+        "source": "OXTR",
+        "target": "PGR",
+        "etype": "ppi",
+        "cohort": "specific",
+        "score": 0.625,
+        "score_no_tm": 0.118,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_ALK_PGR",
+        "source": "ALK",
+        "target": "PGR",
+        "etype": "ppi",
+        "cohort": "specific",
+        "score": 0.402,
+        "score_no_tm": 0.076,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_BRAF_PGR",
+        "source": "BRAF",
+        "target": "PGR",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.45,
+        "score_no_tm": 0.071,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_PGR_PRKCA",
+        "source": "PGR",
+        "target": "PRKCA",
+        "etype": "ppi",
+        "cohort": "specific",
+        "score": 0.547,
+        "score_no_tm": 0.0,
+        "survives_no_tm": false,
+        "is_physical": true,
+        "tm_exclusive": true
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_PGR_PTGS2",
+        "source": "PGR",
+        "target": "PTGS2",
+        "etype": "ppi",
+        "cohort": "specific",
+        "score": 0.587,
+        "score_no_tm": 0.047,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_PGR_PIK3R1",
+        "source": "PGR",
+        "target": "PIK3R1",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.931,
+        "score_no_tm": 0.902,
+        "survives_no_tm": true,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_ADRB1_MAOA",
+        "source": "ADRB1",
+        "target": "MAOA",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.401,
+        "score_no_tm": 0.042,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_MAOA_PTGS2",
+        "source": "MAOA",
+        "target": "PTGS2",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.466,
+        "score_no_tm": 0.0,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": true
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_MAOA_SNCA",
+        "source": "MAOA",
+        "target": "SNCA",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.71,
+        "score_no_tm": 0.057,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_ADRB3_FTO",
+        "source": "ADRB3",
+        "target": "FTO",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.41,
+        "score_no_tm": 0.0,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": true
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_ADRB1_ADRB3",
+        "source": "ADRB1",
+        "target": "ADRB3",
+        "etype": "ppi",
+        "cohort": "specific",
+        "score": 0.907,
+        "score_no_tm": 0.901,
+        "survives_no_tm": true,
+        "is_physical": true,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_PTGS2_SNCA",
+        "source": "PTGS2",
+        "target": "SNCA",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.428,
+        "score_no_tm": 0.074,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_BRAF_PTGS2",
+        "source": "BRAF",
+        "target": "PTGS2",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.428,
+        "score_no_tm": 0.087,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_PRKCA_PTGS2",
+        "source": "PRKCA",
+        "target": "PTGS2",
+        "etype": "ppi",
+        "cohort": "specific",
+        "score": 0.626,
+        "score_no_tm": 0.062,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_ALK_BRAF",
+        "source": "ALK",
+        "target": "BRAF",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.405,
+        "score_no_tm": 0.0,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": true
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_ALK_PIK3R1",
+        "source": "ALK",
+        "target": "PIK3R1",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.973,
+        "score_no_tm": 0.935,
+        "survives_no_tm": true,
+        "is_physical": true,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_BRAF_PRKCA",
+        "source": "BRAF",
+        "target": "PRKCA",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.937,
+        "score_no_tm": 0.927,
+        "survives_no_tm": true,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_BRAF_PIK3R1",
+        "source": "BRAF",
+        "target": "PIK3R1",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.6,
+        "score_no_tm": 0.101,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_PIK3R1_SNCA",
+        "source": "PIK3R1",
+        "target": "SNCA",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.42,
+        "score_no_tm": 0.0,
+        "survives_no_tm": false,
+        "is_physical": false,
+        "tm_exclusive": true
+      }
+    },
+    {
+      "data": {
+        "id": "ppi_PIK3R1_VAV1",
+        "source": "PIK3R1",
+        "target": "VAV1",
+        "etype": "ppi",
+        "cohort": "flavonoid_injected",
+        "score": 0.98,
+        "score_no_tm": 0.961,
+        "survives_no_tm": true,
+        "is_physical": true,
+        "tm_exclusive": false
+      }
+    },
+    {
+      "data": {
+        "id": "tp_NR3C1_hsa04080",
+        "source": "NR3C1",
+        "target": "hsa04080",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "KEGG gene-level ORA (FDR=1.20e-05)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_OPRD1_hsa04080",
+        "source": "OPRD1",
+        "target": "hsa04080",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "KEGG gene-level ORA (FDR=1.20e-05)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_ADRB2_hsa04080",
+        "source": "ADRB2",
+        "target": "hsa04080",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "KEGG gene-level ORA (FDR=1.20e-05)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_OXTR_hsa04080",
+        "source": "OXTR",
+        "target": "hsa04080",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "KEGG gene-level ORA (FDR=1.20e-05)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_ADRB3_hsa04080",
+        "source": "ADRB3",
+        "target": "hsa04080",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "KEGG gene-level ORA (FDR=1.20e-05)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_ADRB1_hsa04080",
+        "source": "ADRB1",
+        "target": "hsa04080",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "KEGG gene-level ORA (FDR=1.20e-05)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_ADRB2_hsa04020",
+        "source": "ADRB2",
+        "target": "hsa04020",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "KEGG gene-level ORA (FDR=1.25e-05)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_OXTR_hsa04020",
+        "source": "OXTR",
+        "target": "hsa04020",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "KEGG gene-level ORA (FDR=1.25e-05)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_ADRB3_hsa04020",
+        "source": "ADRB3",
+        "target": "hsa04020",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "KEGG gene-level ORA (FDR=1.25e-05)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_ADRB1_hsa04020",
+        "source": "ADRB1",
+        "target": "hsa04020",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "KEGG gene-level ORA (FDR=1.25e-05)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_PRKCA_hsa04020",
+        "source": "PRKCA",
+        "target": "hsa04020",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "KEGG gene-level ORA (FDR=1.25e-05)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_NR3C1_GO:0007610",
+        "source": "NR3C1",
+        "target": "GO:0007610",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "Process gene-level ORA (FDR=5.70e-05)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_OPRD1_GO:0007610",
+        "source": "OPRD1",
+        "target": "GO:0007610",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "Process gene-level ORA (FDR=5.70e-05)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_OXTR_GO:0007610",
+        "source": "OXTR",
+        "target": "GO:0007610",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "Process gene-level ORA (FDR=5.70e-05)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_ADRB3_GO:0007610",
+        "source": "ADRB3",
+        "target": "GO:0007610",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "Process gene-level ORA (FDR=5.70e-05)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_PTGS2_GO:0007610",
+        "source": "PTGS2",
+        "target": "GO:0007610",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "Process gene-level ORA (FDR=5.70e-05)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_ALK_GO:0007610",
+        "source": "ALK",
+        "target": "GO:0007610",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "Process gene-level ORA (FDR=5.70e-05)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_SCN9A_GO:0007610",
+        "source": "SCN9A",
+        "target": "GO:0007610",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "Process gene-level ORA (FDR=5.70e-05)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_OPRD1_HSA-388396",
+        "source": "OPRD1",
+        "target": "HSA-388396",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "RCTM gene-level ORA (FDR=1.10e-04)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_ADRB2_HSA-388396",
+        "source": "ADRB2",
+        "target": "HSA-388396",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "RCTM gene-level ORA (FDR=1.10e-04)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_OXTR_HSA-388396",
+        "source": "OXTR",
+        "target": "HSA-388396",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "RCTM gene-level ORA (FDR=1.10e-04)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_ADRB3_HSA-388396",
+        "source": "ADRB3",
+        "target": "HSA-388396",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "RCTM gene-level ORA (FDR=1.10e-04)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_ADRB1_HSA-388396",
+        "source": "ADRB1",
+        "target": "HSA-388396",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "RCTM gene-level ORA (FDR=1.10e-04)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_PRKCA_HSA-388396",
+        "source": "PRKCA",
+        "target": "HSA-388396",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "RCTM gene-level ORA (FDR=1.10e-04)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_VAV1_HSA-388396",
+        "source": "VAV1",
+        "target": "HSA-388396",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "RCTM gene-level ORA (FDR=1.10e-04)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_OPRD1_HSA-6785807",
+        "source": "OPRD1",
+        "target": "HSA-6785807",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "RCTM gene-level ORA (FDR=1.32e-02)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_IL1B_HSA-6785807",
+        "source": "IL1B",
+        "target": "HSA-6785807",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "RCTM gene-level ORA (FDR=1.32e-02)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_PTGS2_HSA-6785807",
+        "source": "PTGS2",
+        "target": "HSA-6785807",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "RCTM gene-level ORA (FDR=1.32e-02)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_NR3C1_HSA-4090294",
+        "source": "NR3C1",
+        "target": "HSA-4090294",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "RCTM gene-level ORA (FDR=3.94e-02)"
+      }
+    },
+    {
+      "data": {
+        "id": "tp_PGR_HSA-4090294",
+        "source": "PGR",
+        "target": "HSA-4090294",
+        "etype": "target_pathway",
+        "cohort": "specific",
+        "evidence": "RCTM gene-level ORA (FDR=3.94e-02)"
+      }
+    }
+  ]
+}

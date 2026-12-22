@@ -1,0 +1,49 @@
+{
+  "schema": 2,
+  "target_name": "NR3C1_7PRX",
+  "site_mode": "holo_validated",
+  "report": "informe_seleccion_diana.md",
+  "pdb_id": "7PRX",
+  "existing_original": "originales/7PRX.pdb",
+  "species": "Homo sapiens",
+  "uniprot_id": "P04150",
+  "chains": ["A"],
+  "reference_ligand": "82H",
+  "reference_chain": "A",
+  "reference_number": 801,
+  "selection_reason": "Dominio LBD wild-type 100% humano de NR3C1 (P04150, 2.20 A, cero mutaciones ingenierizadas frente a 7 mutaciones en 4P6W, cero atomos/bucles internos faltantes, ocupacion 1.0) co-cristalizado con el modulador voluminoso velsecorat (82H, 607 Da, 44 atomos pesados), cuyo bolsillo expandido es estericamente compatible con triterpenos nor-seco-friedelanos (516-575 Da).",
+  "required_residues": [560, 563, 564, 566, 570, 600, 601, 604, 623, 639, 642, 643, 646, 735, 736, 739, 747, 749, 753],
+  "box_center_A": null,
+  "box_size_A": [26.0, 20.0, 22.0],
+  "box_padding_A": 5.0,
+  "box_reason": "Caja centrada en el centroide de 82H ([40.880, 6.249, 50.183] A, span 16.98 x 5.96 x 11.39 A) con margen >= 4.5 A por lado cubriendo el bolsillo esteroideo expandido completo.",
+  "deprotonate_carboxylates": false,
+  "ligand_protonation_reason": "Protonacion nominal pH 7.4 aplicada en prepare-ligands (--protonate-ph74); galphiminas A-I, quercetina y kaempferol son neutros y acido galico se desprotona a galato; sin calculo continuo de pKa.",
+  "histidine_templates": {},
+  "histidine_variants": [{"name": "", "templates": {}}],
+  "cysteine_thiolates": [],
+  "modified_residues": [],
+  "retained_metals": [],
+  "retained_cofactors": [],
+  "compare_bridge_waters": true,
+  "water_conservation_required": false,
+  "bridge_water_residues": [564, 570, 642],
+  "retained_waters": [],
+  "water_reason": "Evaluar variante seca y variante con aguas puente polares cercanas a Asn564/Gln570/Gln642 (<= 3.5 A, ocupacion >= 0.9).",
+  "component_policy": {
+    "retain": ["Cadena A proteica (NR3C1 LBD wild-type 529-776)", "Aguas puente candidatas en variante humeda"],
+    "remove": ["Cadena B (peptido coactivador NCOA2 distal al bolsillo)", "82H (extraido como referencia cristalografica)", "Resto de HOH"],
+    "reason": "Conservar exclusivamente el dominio LBD wild-type funcional y el entorno del bolsillo de union."
+  },
+  "contacts": [
+    {"label": "Asn564", "chain": "A", "residue": "ASN", "number": 564, "atoms": ["OD1", "ND2"], "max_A": 3.8},
+    {"label": "Gln642", "chain": "A", "residue": "GLN", "number": 642, "atoms": ["OE1", "NE2"], "max_A": 3.8},
+    {"label": "Gln570", "chain": "A", "residue": "GLN", "number": 570, "atoms": ["OE1", "NE2"], "max_A": 4.0}
+  ],
+  "numbering_map": [],
+  "validation_criterion": "rmsd_and_geometry",
+  "sources": [
+    "https://www.rcsb.org/structure/7PRX",
+    "https://www.uniprot.org/uniprotkb/P04150"
+  ]
+}

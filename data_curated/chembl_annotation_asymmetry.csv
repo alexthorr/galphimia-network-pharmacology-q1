@@ -1,0 +1,13 @@
+compound_id,compound_name,cohort,chembl_version,raw_human_records,valid_uncensored_records_gt0_lte10uM,unique_human_single_proteins
+GG01,Galphimine A,Cohort_A_Specific_Triterpene,ChEMBL_37,0,0,0
+GG02,Galphimine B,Cohort_A_Specific_Triterpene,ChEMBL_37,0,0,0
+GG04,Galphimine D,Cohort_A_Specific_Triterpene,ChEMBL_37,0,0,0
+GG05,Galphimine E,Cohort_A_Specific_Triterpene,ChEMBL_37,0,0,0
+GG06,Galphimine F,Cohort_A_Specific_Triterpene,ChEMBL_37,0,0,0
+GG15,Quercetin,Cohort_B_Ubiquitous_Phenolic,ChEMBL_37,186,147,85
+GG16,Kaempferol,Cohort_B_Ubiquitous_Phenolic,ChEMBL_37,58,40,33
+GG17,Gallic acid,Cohort_B_Ubiquitous_Phenolic,ChEMBL_37,18,16,15
+GG18,Methyl gallate,Cohort_B_Ubiquitous_Phenolic,ChEMBL_37,1,1,1
+GG21,β-Sitosterol,Cohort_C_Lipophilic_CoConstituent,ChEMBL_37,3,2,1
+GG24,α-Amyrin,Cohort_C_Lipophilic_CoConstituent,ChEMBL_37,3,1,1
+GG25,β-Amyrin,Cohort_C_Lipophilic_CoConstituent,ChEMBL_37,0,0,0

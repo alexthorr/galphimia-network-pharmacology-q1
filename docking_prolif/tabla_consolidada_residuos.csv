@@ -1,0 +1,13 @@
+﻿target,protein_residue,canonical_residue,compounds_with_nonvdw,compounds_with_specific,denominator_all_compounds,denominator_compatible_compounds,percent_of_all_compounds,interaction_types,specific_types,in_reference,functional_site
+NR3C1_7PRX,ARG611.A,ARG611.A,1,1,12,5,8.333333333333334,Anionic;Hydrophobic,Anionic,False,False
+NR3C1_7PRX,CYS736.A,CYS736.A,1,0,12,5,8.333333333333334,Hydrophobic,,False,True
+NR3C1_7PRX,GLN570.A,GLN570.A,3,1,12,5,25.0,HBAcceptor;Hydrophobic,HBAcceptor,True,True
+NR3C1_7PRX,GLN642.A,GLN642.A,2,0,12,5,16.666666666666668,Hydrophobic,,True,True
+NR3C1_7PRX,LEU544.A,LEU544.A,1,1,12,5,8.333333333333334,HBAcceptor,HBAcceptor,False,False
+NR3C1_7PRX,LEU563.A,LEU563.A,2,0,12,5,16.666666666666668,Hydrophobic,,True,True
+NR3C1_7PRX,LEU608.A,LEU608.A,2,0,12,5,16.666666666666668,Hydrophobic,,True,False
+NR3C1_7PRX,MET560.A,MET560.A,2,0,12,5,16.666666666666668,Hydrophobic,,True,True
+NR3C1_7PRX,MET604.A,MET604.A,4,0,12,5,33.333333333333336,Hydrophobic,,True,True
+NR3C1_7PRX,PHE623.A,PHE623.A,5,3,12,5,41.666666666666664,HBDonor;Hydrophobic;PiStacking,HBDonor;PiStacking,True,True
+NR3C1_7PRX,TYR735.A,TYR735.A,1,0,12,5,8.333333333333334,Hydrophobic,,False,True
+NR3C1_7PRX,VAL543.A,VAL543.A,1,0,12,5,8.333333333333334,Hydrophobic,,False,False

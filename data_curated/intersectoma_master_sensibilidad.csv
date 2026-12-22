@@ -1,0 +1,24 @@
+gene_symbol,in_anxiety_axis,in_inflammation_axis,in_both_axes,ot_anxiety_score,ot_gad_score,ot_inflammation_score,ot_schizophrenia_score,ot_max_clinical_axis_score,uniprot_id,target_name,target_class,n_galphimines_all,n_galphimines_p010,max_st_prob,mean_st_prob,galphimine_list,n_flavonoids_chembl,best_flav_nM,flavonoid_list,cohort_origin
+PRKCA,True,False,False,0.3365,0.0,0.0103,0.0,0.3365,P17252,Protein kinase C alpha,Kinase,9,7,0.133944629355,0.11370849288953333,Galphimine A; Galphimine B; Galphimine C; Galphimine D; Galphimine E; Galphimine F; Galphimine G; Galphimine H; Galphimine I,0,,,Galphimine_Specific_Only
+NR3C1,True,False,False,0.1443,0.0192,0.0121,0.0,0.1443,P04150,Glucocorticoid receptor,Nuclear receptor,9,5,0.142209034952,0.10388501538911112,Galphimine A; Galphimine B; Galphimine C; Galphimine D; Galphimine E; Galphimine F; Galphimine G; Galphimine H; Galphimine I,0,,,Galphimine_Specific_Only
+OPRK1,True,False,False,0.3828,0.0739,0.0,0.5155,0.3828,P41145,Kappa Opioid receptor,Family A G protein-coupled receptor,9,5,0.125687252905,0.10204926182833333,Galphimine A; Galphimine B; Galphimine C; Galphimine D; Galphimine E; Galphimine F; Galphimine G; Galphimine H; Galphimine I,0,,,Galphimine_Specific_Only
+OPRD1,True,False,False,0.3496,0.0,0.0,0.5104,0.3496,P41143,Delta opioid receptor,Family A G protein-coupled receptor,7,5,0.125687252905,0.10995125894971428,Galphimine A; Galphimine B; Galphimine C; Galphimine F; Galphimine G; Galphimine H; Galphimine I,0,,,Galphimine_Specific_Only
+PGR,True,False,False,0.3304,0.0,0.0,0.0,0.3304,P06401,Progesterone receptor,Nuclear receptor,9,5,0.125687252905,0.10204926182833333,Galphimine A; Galphimine B; Galphimine C; Galphimine D; Galphimine E; Galphimine F; Galphimine G; Galphimine H; Galphimine I,0,,,Galphimine_Specific_Only
+PTGS2,True,False,False,0.2352,0.0,0.0117,0.3369,0.2352,P35354,Cyclooxygenase-2,Oxidoreductase,9,5,0.125687252905,0.10204926182833333,Galphimine A; Galphimine B; Galphimine C; Galphimine D; Galphimine E; Galphimine F; Galphimine G; Galphimine H; Galphimine I,0,,,Galphimine_Specific_Only
+VAV1,True,False,False,0.1183,0.0,0.0,0.0,0.1183,P15498,Proto-oncogene vav,Unclassified protein,7,3,0.125687252905,0.09529555009214286,Galphimine A; Galphimine B; Galphimine D; Galphimine E; Galphimine G; Galphimine H; Galphimine I,0,,,Galphimine_Specific_Only
+SCN9A,True,False,False,0.4076,0.0739,0.0104,0.398,0.4076,Q15858,Sodium channel protein type IX alpha subunit,Voltage-gated ion channel,2,2,0.121906255063,0.121906255063,Galphimine A; Galphimine H,0,,,Galphimine_Specific_Only
+ADRB2,True,False,False,0.4037,0.0133,0.0,0.0,0.4037,P07550,Adrenergic receptor beta,Family A G protein-coupled receptor,1,1,0.125687252905,0.125687252905,Galphimine C,0,,,Galphimine_Specific_Only
+ADRB1,True,False,False,0.3841,0.0037,0.0,0.0,0.3841,P08588,Beta-1 adrenergic receptor,Family A G protein-coupled receptor,1,1,0.125687252905,0.125687252905,Galphimine C,0,,,Galphimine_Specific_Only
+ADRB3,True,False,False,0.3742,0.3684,0.0,0.0,0.3742,P13945,Beta-3 adrenergic receptor,Family A G protein-coupled receptor,1,1,0.125687252905,0.125687252905,Galphimine C,0,,,Galphimine_Specific_Only
+OXTR,True,False,False,0.3297,0.0345,0.0,0.0,0.3297,P30559,Oxytocin receptor,Family A G protein-coupled receptor,1,1,0.125687252905,0.125687252905,Galphimine B,0,,,Galphimine_Specific_Only
+ALK,True,False,False,0.1135,0.0,0.0,0.0,0.1135,Q9UM73,ALK tyrosine kinase receptor,Kinase,1,1,0.125687252905,0.125687252905,Galphimine C,1,3320.0,Quercetin,Both_Galphimine_and_Flavonoid
+IL1B,True,False,False,0.1076,0.0523,0.036,0.0,0.1076,P01584,Interleukin-1 beta,Secreted protein,1,1,0.125687252905,0.125687252905,Galphimine B,0,,,Galphimine_Specific_Only
+BRAF,True,False,False,0.1191,0.0,0.0,0.0,0.1191,P15056,Serine/threonine-protein kinase B-raf,Kinase,1,0,0.0743922719035,0.0743922719035,Galphimine G,1,7589.0,Quercetin,Both_Galphimine_and_Flavonoid
+DRD4,True,False,False,0.5822,0.0052,0.0,0.6377,0.5822,,,,0,0,,,,1,7846.0,Quercetin,Flavonoid_Injected_Only
+CA2,True,False,False,0.4011,0.0,0.0,0.0,0.4011,,,,0,0,,,,3,2250.0,Gallic acid; Kaempferol; Quercetin,Flavonoid_Injected_Only
+CA4,True,False,False,0.3976,0.0,0.0,0.0,0.3976,,,,0,0,,,,2,7890.0,Gallic acid; Quercetin,Flavonoid_Injected_Only
+FTO,True,False,False,0.321,0.0,0.0,0.3787,0.321,,,,0,0,,,,1,9500.0,Quercetin,Flavonoid_Injected_Only
+SNCA,True,False,False,0.2408,0.0,0.0,0.3056,0.2408,,,,0,0,,,,1,4430.0,Gallic acid,Flavonoid_Injected_Only
+NOX4,True,False,False,0.2048,0.0,0.01,0.0,0.2048,,,,0,0,,,,2,680.0,Kaempferol; Quercetin,Flavonoid_Injected_Only
+PIK3R1,True,False,False,0.1534,0.0,0.0111,0.2839,0.1534,,,,0,0,,,,1,3800.0,Quercetin,Flavonoid_Injected_Only
+MAOA,True,False,False,0.1063,0.0192,0.0,0.0,0.1063,,,,0,0,,,,1,1520.0,Quercetin,Flavonoid_Injected_Only

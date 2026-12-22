@@ -1,0 +1,15 @@
+gene_symbol,degree,betweenness,harmonic_closeness,is_hub_gt_mean,is_hub_gt_2xmean,module_greedy_modularity,degree_noTM,betweenness_noTM,degree_physical
+ADRB2,7,0.2244,0.641,True,True,M2,2,0.0,4
+PTGS2,7,0.1047,0.6538,True,True,M3,1,0.0,0
+PGR,6,0.1239,0.5897,True,False,M1,1,0.0,2
+IL1B,6,0.047,0.6154,True,False,M1,1,0.0,0
+NR3C1,5,0.0192,0.5769,True,False,M1,1,0.0,2
+OXTR,5,0.0192,0.5769,True,False,M1,0,0.0,1
+PRKCA,3,0.0,0.4744,False,False,M1,0,0.0,1
+OPRD1,2,0.0,0.4487,False,False,M3,0,0.0,0
+ADRB1,2,0.0,0.4167,False,False,M2,2,0.0,2
+ADRB3,2,0.0,0.4167,False,False,M2,2,0.0,2
+ALK,1,0.0,0.359,False,False,M1,0,0.0,0
+OPRK1,0,0.0,0.0,False,False,Isolated,0,0.0,0
+SCN9A,0,0.0,0.0,False,False,Isolated,0,0.0,0
+VAV1,0,0.0,0.0,False,False,Isolated,0,0.0,0

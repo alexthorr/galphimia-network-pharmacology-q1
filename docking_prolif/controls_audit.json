@@ -1,0 +1,21 @@
+{
+  "negative_control_translated_1000A": {
+    "passed": true,
+    "translation_A": [
+      1000.0,
+      1000.0,
+      1000.0
+    ],
+    "detected_interactions": 0,
+    "geometry_site_pass": false,
+    "buried_ligand_sasa_fraction": 0.0
+  },
+  "positive_reference_control": {
+    "present": true,
+    "role": "reference_crystal",
+    "reference_ligand": "82H",
+    "non_vdw_features": 11,
+    "interpretable_features": 11,
+    "pose_geometry_pass": true
+  }
+}
